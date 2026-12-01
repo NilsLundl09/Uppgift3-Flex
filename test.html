@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex & Grid</title>
+
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+
+        .grid-span-2 {
+            grid-column: span 2; 
+        }
+    
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="flex-layout">
+                <img class="logo" src="img/froggy.webp" alt="Froggy logotyp">
+                <p class="main-title">Flexbox</p>
+            </div>
+            <ul class="primary-navigation">
+                <li><a class="nav-link" href="#">Hem</a></li>
+                <li><a class="nav-link" href="#flex-section">Flex</a></li>
+                <li><a class="nav-link" href="#flex-grid">Grid</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <article>
+            <header>
+                <h1>Ska jag använda Flexbox eller CSS Grid?</h1>
+                <p>
+                    Flexbox och CSS Grid är två metoder för att bygga upp en layout med CSS. De jämförs ofta med
+                    varandra, trots att det är ganska stor skillnad mellan dem. I det här inlägget delar jag med mig
+                    av fördelar och nackdelar med de båda metoderna. 
+                    <a class="inline-link"  href="https://whitespace.se/blogg/ska-jag-anvanda-flexbox-eller-css-grid/">Läs mer här</a>.
+                </p>
+            </header>
+
+            <section>
+                <h2>För- &amp; nackdelar med Flexbox</h2>
+                <ul>
+                    <li>Flexbox är bra för att strukturera innehållet (rubriker,stycken,länkar m.m) i olika element (containers, sidhuvud, brödtext, m.m).</li>
+                    <li>Optimerat för endimensionella element (antingen i en rad eller i en kolumn).</li>
+                    <li>Bör inte användas för tvådimensionella layouter.</li>
+                    <li>Kräver ofta mindre kod än CSS Grid vid enkla upplinjeringar.</li>
+                    <li>Tillåter "flexbarn" att vara mer självständiga med flexibla storlekar.</li>
+                    
+                    
+                </ul>
+                <img src="img/flexbox-1.jpg" alt="Illustration över hur flexbox fungerar">
+            </section>
+
+            <section>
+                <h2>För- &amp; nackdelar med CSS Grid</h2>
+                <ul>
+                    <li>Bra för tvådimensionella layouter (både rader och kolumner samtidigt).</li>
+                    <li>Ger full kontroll över layoutens övergripande struktur och dess "barn".</li>
+                    <li>Kan kännas mer komplext på grund av egenskaperna <code>grid-column</code> och <code>grid-row</code>.</li>
+                    <li>Mindre lämpat för enkla, endimensionella komponenter.</li>
+                </ul>
+                <img src="img/cssgrid-1.jpg" alt="Illustration över hur CSS Grid-rader och kolumner fungerar">
+            </section>
+
+            <section>
+                <h2>Grid eller flexbox?</h2>
+                <ul>
+                    <li>Flexbox är bättre för endimensionella layouter.</li>
+                    <li>Grid är bättre för tvådimensionella layouter.</li>
+                    <li>I flexbox bestämmer barnen sin egen storlek baserat på sitt innehåll.</li>
+                    <li>Grid ligger i ett rutnät. Bra om man vill ha mycket kontroll över kolumner och former.</li>
+                    <li>Videon ger exempel på i vilka fall grid bör användas och i vilka fall flex är bättre.</li>
+                    
+                    
+                </ul>
+                <iframe width="873" height="491" src="https://www.youtube.com/embed/3elGSZSWTbM" title="Flexbox or grid - How to decide?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </section>
+
+            <section>
+                <h2>Slutsats</h2>
+                <p>
+                    Sammanfattningsvis bör båda användas i din layout! CSS Grid är bäst för den övergripande 
+                    tvådimensionella sidlayouten, medan Flexbox lyser när du vill rikta in innehåll i endimensionella 
+                    komponenter som navbarer, knappar eller kort.
+                </p>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <nav>
+            <ul>
+                <li><a href="#">Integritetspolicy</a></li>
+                <li><a href="#">Kontakt</a></li>
+            </ul>
+        </nav>
+        <p>&copy; 2026 Flex & Grid Guiden</p>
+    </footer>
+</body>
+
+</html>
